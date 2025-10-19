@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	font-family: 'Poppins',sans-serif;
+	color: #222;
+	line-height: 1.6;
+	background-color: #f7f9fc;
+}
+.navbar{
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 60px;
+	background-color: #fff;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	position: sticky;
+	top: 0;
+	z-index: 1000; 
+}
+.logo{
+	font-weight: 700;
+	color: #0077ff;
+}
+.nav-links{
+	list-style: none;
+	display: flex;
+	gap: 30px;
+}
+.nav-links a{
+	text-decoration: none;
+	color:#333;
+	font-weight: 500;
+	transition: color 0.3s ease;
+}
+.nav-links a:hover{
+	color: #0077ff;
+}
+.hero{
+	background: linear-gradient(135deg,#0077ff,#00c6ff);
+	color: #fff;
+	padding: 120px 40px;
+	text-align: center;
+}
+.hero-content h2{
+	font-size: 2em;
+	margin-bottom: 15px;
+}
+.hero-content span{
+	color: ##ffe600;
+}
+.hero-content p{
+	font-size: 1.1em;
+	margin-bottom: 30px;
+}
+.btn{
+	background-color: #ffe600;
+	color: #222;
+	padding: 12px 25px;
+	border-radius: 5px;
+	text-decoration: none;
+	font-weight: bold;
+	transition: background 0.3s ease,transform 0.3s ease;
+}
+.btn-hover{
+	background-color: #fff;
+	transform: translateY(-3px);
+}
+.about,.projects,.contact{
+	padding: 80px 60px;
+	text-align: center;
+}
+.about p{
+	max-width: 700px;
+	margin: 20px auto;
+}
+.project-grid{
+	display: grid;
+	grid-template-columns: repeat(auto-fit,minmax(280px,1fr)) ;
+	gap: 30px;
+	margin-top:40px;
+}
+.project-card{
+	background-color: #fff;
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+	transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.project-card:hover{
+	transform: translateY(-8px);
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+.project-card img{
+	width: 100%;
+	display: block;
+}
+.project-card h3{
+	margin: 15px 0 5px;
+	color: #0077ff;
+}
+.contact p{
+	margin: 15px 0 25px;
+}
+footer{
+	text-align: center;
+	padding: 20px;
+	background-color: #0077ff;
+	color: #fff;
+	font-size: 0.9em;
+}
+@media(max-width: 768px){
+	.navbar{
+		flex-direction: column;
+		padding:20px;
+	}
+	.nav-links{
+		flex-direction: column;
+		gap: 15px;
+	}
+	.hero-content h2{
+		font-size: 2em;
+	}
+}
